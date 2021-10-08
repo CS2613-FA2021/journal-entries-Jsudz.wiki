@@ -14,20 +14,26 @@ Again, a lot of of this is very Java-like so there is no need to comment on cert
 
 * The number of ways to declare a function in JS is surprisingly high:
 
-The standard way, which has to be declared above any code where it is called:
-`const doWork = function(input){
-      //Do said work
+The standard way, which has to be declared above any code where it is called: 
+```javascript
+const doWork = function(input){
+      //TODO: the work
       return theWork;
-};`
+};
+```
 
-The shorter way, can be declared at any point (note the lack of semicolon):
-`function doWork(input){
+The shorter way, can be declared at any point (note the lack of semicolon after the final bracket):
+```javascript
+function doWork(input){
      //work
      return theWork;
-}`
+}
+```
 
 Ultra-short way that works well for one-liners:
-'const multiply = (x, y) => x * y;'
+```javascript
+const multiply = (x, y) => x * y;
+```
 parentheses can be dropped if there is 1 parameter, {}'s must be added if the code is more than 1 line
 
 * Parameters can be optional in JS.  a method can check if a parameter has been provided with 'if (paramName === undefined)', and extra parameters given when calling a function are simply ignored.
