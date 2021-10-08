@@ -1,1 +1,3 @@
-JavaScript Journal Categories
+# JavaScript Journal Categories:
+
+## [[JS Syntax & Semantics]]
