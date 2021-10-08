@@ -30,7 +30,7 @@ Ultra-short way that works well for one-liners:
 'const multiply = (x, y) => x * y;'
 parentheses can be dropped if there is 1 parameter, {}'s must be added if the code is more than 1 line
 
-*Parameters can be optional in JS.  a method can check if a parameter has been provided with 'if (paramName === undefined)', and extra parameters given when calling a function are simply ignored.
+* Parameters can be optional in JS.  a method can check if a parameter has been provided with 'if (paramName === undefined)', and extra parameters given when calling a function are simply ignored.
 
 * A variable declared as "var" will be always be in the scope of the entire function it's defined in. Using "let", however, restricts the scope to the block of code it is defined in. This can be a loop, if, etc.
 
