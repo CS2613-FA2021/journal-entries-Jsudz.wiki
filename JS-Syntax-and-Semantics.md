@@ -40,6 +40,10 @@ parentheses can be dropped if there is 1 parameter, {}'s must be added if the co
 
 * A variable declared as "var" will be always be in the scope of the entire function it's defined in. Using "let", however, restricts the scope to the block of code it is defined in. This can be a loop, if, etc.
 
+Sources:
 
+[1] [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)
+
+Unless otherwise specified, all information about the language comes from https://eloquentjavascript.net/
 
 
