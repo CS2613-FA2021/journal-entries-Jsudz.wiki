@@ -1,5 +1,5 @@
-Welcome to John Sutherland's wiki
+# Welcome to John Sutherland's wiki
 
-[[Javascript]]
+## [[Javascript]]
 
 
