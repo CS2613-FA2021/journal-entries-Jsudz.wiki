@@ -1,0 +1,1 @@
+A lot like java, maybe i'll find something to add later
