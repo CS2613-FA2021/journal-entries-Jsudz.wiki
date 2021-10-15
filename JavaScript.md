@@ -3,3 +3,5 @@
 ## [[JS Syntax and Semantics]]
 
 ## [[JS Data Structures and Libraries]]
+
+## [[JS Supported Paradigms]]
