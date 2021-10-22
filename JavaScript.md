@@ -6,4 +6,4 @@
 
 ## [[JS Supported Paradigms]]
 
-## [[Under The Hood]]
+## [[Js Under The Hood]]
