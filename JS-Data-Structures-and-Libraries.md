@@ -24,3 +24,7 @@ JSON is Javascript's main data interchange format. Compared to XML, another wide
 * D3.js - Provides libraries to aid in visualizing data, This library seems like it would be good for creating fancy infographics for a webpage
 * Anime.js - Library for making procedural art and animations in javascript. this seems like another interesting library for adding interesting dynimic elements for a webpage, or judt for creating procedural art in general.
 * About a dozen million libraries to facilitate the creation of webpages and apps
+
+### Sources
+[1] https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures
+[2] https://avato.co/developers/pros-cons-json-vs-xml/
