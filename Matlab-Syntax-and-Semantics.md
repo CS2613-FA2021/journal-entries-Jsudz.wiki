@@ -12,7 +12,7 @@ Arrays of numbers can be created concisely with the following notation: `1:10`, 
 
 ## Loops
 
-Loops in matlab are interesting. a simple for loop that prints 1 through 10 looks like this:
+Loops in Matlab are interesting. a simple for loop that prints 1 through 10 looks like this:
 ```
 for i = 1:10
    disp(i)
